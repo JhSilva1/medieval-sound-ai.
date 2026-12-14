@@ -23,7 +23,6 @@ Criar experiências sonoras para três cenários:
 
 - ChatGPT — Engenharia de prompts e planejamento.
 - Suno AI — Geração de trilhas sonoras.
-- ElevenLabs — Geração de efeitos sonoros (planejado).
 - GitHub — Documentação do projeto.
 
 ## 🧐 Processo de Criação
@@ -40,6 +39,14 @@ Criar experiências sonoras para três cenários:
 
 **Resultado:** A primeira trilha sonora foi gerada no Suno AI
 e aprovada após avaliação auditiva.
+
+
+### 🎧 Ouça a trilha sonora
+
+[▶️ Acessar trilha sonora da Taverna Medieval](assets/audio/tavern/MAP-rumors-of-the-road.m4a)
+
+[📄 Consultar prompt e processo de criação](assets/audio/tavern/README.md)
+
 
 ## 🚀 Resultados
 
