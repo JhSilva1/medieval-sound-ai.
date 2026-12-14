@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36345949/README.md)
 # 🍺 Taverna medieval
 
 Ferramenta: Suno AI. Os prompts abaixo registram as instruções planejadas; BPM, instrumentos e loop não foram medidos.
