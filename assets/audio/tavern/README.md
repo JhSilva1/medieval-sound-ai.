@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36348624/README.md)
-# 🍺 Taverna medieval
+# 🍺 Taverna Medieval
 
 ![Capa do cenário](../../images/tavern.jpeg)
 
@@ -7,12 +6,14 @@
 
 Ferramenta: Suno AI. Os prompts abaixo registram as instruções planejadas; BPM, instrumentos e loop não foram medidos.
 
-## Rumors of the Road
+---
+
+## 🎵 Rumors of the Road
 
 - **Finalidade:** Trilha principal.
 - **Arquivo original:** `MAP-rumors-of-the-road.m4a`.
 - **Duração aproximada:** 1:51.
-- [Acessar áudio](rumors-of-the-road.m4a)
+- [🎧 Acessar áudio](rumors-of-the-road.m4a)
 
 ### Prompt
 
@@ -24,12 +25,14 @@ Medieval fantasy RPG tavern soundtrack, warm and cheerful atmosphere, featuring 
 
 Arquivo gerado e validado quanto à decodificação. Primeira trilha aprovada pelo autor após escuta.
 
-## Clinking Mugs and Crackling
+---
+
+## 🎵 Clinking Mugs and Crackling
 
 - **Finalidade:** Ambientação.
 - **Arquivo original:** `MAP-clinking-mugs-and-crackling.m4a`.
 - **Duração aproximada:** 2:57.
-- [Acessar áudio](clinking-mugs-and-crackling.m4a)
+- [🎧 Acessar áudio](clinking-mugs-and-crackling.m4a)
 
 ### Prompt
 
@@ -40,3 +43,7 @@ Immersive medieval fantasy tavern soundscape, ambient background chatter, wooden
 ### Resultado
 
 Arquivo gerado e validado quanto à decodificação. Avaliação auditiva detalhada a registrar pelo autor.
+
+---
+
+[⬅️ Voltar ao projeto principal](../../../README.md)
