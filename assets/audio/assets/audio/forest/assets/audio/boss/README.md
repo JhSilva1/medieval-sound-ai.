@@ -1,7 +1,7 @@
 
-# ⚔️ Batalha contra Chefe
+---
 
-## Wrath of the Fallen King
+## Before the Final Battle
 
 ### 🤖 Ferramenta utilizada
 
@@ -9,32 +9,27 @@ Suno AI
 
 ### 🎯 Objetivo
 
-Criar uma trilha sonora épica e intensa para representar
-uma batalha contra um chefe poderoso em um RPG medieval.
-
-### 🎵 Características desejadas
-
-- Instrumentos: orquestra, tambores e coral.
-- Atmosfera: épica e intensa.
-- Ritmo: rápido.
-- BPM sugerido: 150.
-- Estilo: Epic Medieval Fantasy.
+Criar uma trilha sonora de suspense e tensão para
+representar os momentos que antecedem uma batalha
+contra um chefe.
 
 ### 📝 Prompt utilizado
 
-Epic medieval fantasy RPG boss battle soundtrack.
-Powerful cinematic orchestra, thunderous war drums,
-dramatic brass, fast orchestral strings and majestic
-wordless choir. Fast tempo around 150 BPM, intense
-rhythmic patterns, dramatic crescendos and relentless
-energy. Evoke the feeling of facing an ancient fallen
-king in a monumental final battle. Dark heroic
-atmosphere, overwhelming danger, courage and
-determination. No lyrics, no lead vocals, no modern
-electronic instruments. Immersive orchestral combat
-music suitable for looping in a medieval fantasy RPG.
+Dark medieval fantasy RPG pre-boss battle soundtrack.
+Deep ominous cellos, slow war drums, distant wordless
+choir, low orchestral strings and mysterious atmospheric
+textures. Slow tempo around 80 BPM, gradually increasing
+tension and suspense. Evoke the feeling of walking
+through an ancient abandoned castle toward a powerful
+enemy. Cinematic anticipation, impending danger and
+dramatic atmosphere. Controlled intensity, no explosive
+climax, no lyrics, no lead vocals, no modern electronic
+instruments. Immersive background music for the moments
+before an epic boss battle.
 
 ### 🚀 Resultado
 
-Trilha sonora gerada utilizando inteligência artificial
-generativa para representar um combate épico.
+Trilha sonora de preparação para combate gerada
+utilizando inteligência artificial generativa.
+
+[🎧 Acessar trilha sonora](before-the-final-battle.m4a)
