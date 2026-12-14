@@ -1,4 +1,9 @@
+[README.md](https://github.com/user-attachments/files/36348624/README.md)
 # 🍺 Taverna medieval
+
+![Capa do cenário](../../images/tavern.jpeg)
+
+[Voltar ao projeto](../../../README.md)
 
 Ferramenta: Suno AI. Os prompts abaixo registram as instruções planejadas; BPM, instrumentos e loop não foram medidos.
 
