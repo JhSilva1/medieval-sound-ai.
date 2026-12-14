@@ -26,3 +26,35 @@ atendendo às expectativas do projeto.
 
 ### Resultado
 Trilha sonora aprovada na primeira geração.
+
+
+---
+
+## Medieval Tavern Ambience
+
+### Ferramenta utilizada
+
+Suno AI
+
+### Objetivo
+
+Criar uma ambientação sonora que complemente a trilha
+principal da taverna medieval, aumentando a imersão
+do jogador.
+
+### Prompt utilizado
+
+Immersive medieval fantasy tavern soundscape, ambient
+background chatter, wooden mugs clinking, crackling
+fireplace, footsteps on wooden floors, occasional
+distant laughter. Warm and cozy medieval atmosphere.
+Environmental audio, realistic sound effects, no singing,
+no lyrics, no prominent melody, no drums, no modern
+sounds. Background ambience for a medieval RPG game.
+
+### Resultado
+
+Áudio gerado utilizando inteligência artificial generativa.
+
+[🎧 Acessar ambientação sonora](medieval-tavern-ambience.m4a)
+
