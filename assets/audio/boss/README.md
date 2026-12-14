@@ -1,5 +1,9 @@
-[README.md](https://github.com/user-attachments/files/36346285/README.md)
+[README.md](https://github.com/user-attachments/files/36348647/README.md)
 # ⚔️ Batalha contra chefe
+
+![Capa do cenário](../../images/boss.jpeg)
+
+[Voltar ao projeto](../../../README.md)
 
 Ferramenta: Suno AI. Os prompts abaixo registram as instruções planejadas; BPM, instrumentos e loop não foram medidos.
 
