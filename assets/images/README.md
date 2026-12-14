@@ -17,3 +17,31 @@ Esta pasta contém os recursos visuais do projeto Medieval Sound AI, produzidos 
 - Protótipo visual conceitual da plataforma.
 
 O protótipo representa uma proposta de interface e não constitui uma aplicação funcional.
+
+## Galeria
+
+### Logotipo
+
+![Logotipo](logo.png)
+
+### Banner
+
+![Banner](banner.jpeg)
+
+### Taverna
+
+![Taverna](tavern.jpeg)
+
+### Floresta
+
+![Floresta](forest.jpeg)
+
+### Batalha
+
+![Batalha](boss.jpeg)
+
+### Protótipo
+
+![Protótipo](prototype.jpeg)
+
+[Documentação dos prompts](../../prompts-visuais.md) · [Voltar ao projeto](../../README.md)
