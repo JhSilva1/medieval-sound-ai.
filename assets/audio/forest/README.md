@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36348634/README.md)
-# 🌲 Floresta encantada
+# 🌲 Floresta Encantada
 
 ![Capa do cenário](../../images/forest.jpeg)
 
@@ -9,12 +8,14 @@ Ferramenta: Suno AI. Os prompts abaixo registram as instruções planejadas; BPM
 
 **Nota:** os dois arquivos têm nomes semelhantes. A associação entre cada versão e seu prompt precisa ser confirmada no histórico do Suno.
 
-## Whispers of the Ancient Grove
+---
+
+## 🎵 Whispers of the Ancient Grove
 
 - **Finalidade:** Trilha de exploração (associação provisória).
 - **Arquivo original:** `MAP-whispers-of-the-ancient-grove.m4a`.
 - **Duração aproximada:** 3:10.
-- [Acessar áudio](whispers-of-the-ancient-grove.m4a)
+- [🎧 Acessar áudio](whispers-of-the-ancient-grove.m4a)
 
 ### Prompt
 
@@ -26,12 +27,14 @@ Mystical medieval fantasy RPG soundtrack for exploring an enchanted forest. Magi
 
 Arquivo gerado e validado quanto à decodificação. Avaliação auditiva detalhada a registrar pelo autor.
 
-## Whispers of the Ancient Grove — versão 2
+---
+
+## 🎵 Whispers of the Ancient Grove — Versão 2
 
 - **Finalidade:** Ambientação (associação provisória).
 - **Arquivo original:** `MAP-whispers-of-the-ancient-grove (1).m4a`.
 - **Duração aproximada:** 2:50.
-- [Acessar áudio](whispers-of-the-ancient-grove-2.m4a)
+- [🎧 Acessar áudio](whispers-of-the-ancient-grove-2.m4a)
 
 ### Prompt
 
@@ -42,3 +45,7 @@ Immersive enchanted forest soundscape for a medieval fantasy RPG. Gentle wind th
 ### Resultado
 
 Arquivo gerado e validado quanto à decodificação. Avaliação auditiva detalhada a registrar pelo autor.
+
+---
+
+[⬅️ Voltar ao projeto principal](../../../README.md)
