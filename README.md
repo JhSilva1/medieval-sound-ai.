@@ -1,51 +1,56 @@
-# Natural ou Fake Natty? Como Vencer na Era das IAs Generativas
 
-## 🚀 Introdução
-
-> Woooow! Look at this 👀
-
-Olá pessoal, Venilton da DIO aqui! Inspirado na hype _"Natty or Not"_ do fisiculturismo, este Lab da DIO te convida a conhecer o mundo das IAs Generativas, explorando o potencial dessas tendências tecnológicas incríveis!
-
-## 🎯 Bora Pro Desafio!? Você Já Venceu 💪🤓
-
-### Objetivos
-
-1. **Explorar IAs Generativas**: Utilize essas tecnologias para criar conteúdos que sejam o mais realista possível. Seja criativo! Você pode produzir imagens, textos, áudios, vídeos ou combinações de tudo isso!
-1. **Potfólio de Projetos**:
-    1. Faça o "fork" deste repositório, criando uma cópia em seu GitHub pessoal;
-    2. Edite seu README com os detalhes do seu projeto, siga nosso [Template](#template) (é só copiar, colar e preencher);
-    3. Submeta o link do seu repositório na plataforma da DIO. Pronto, você acabou de fortalecer seu portfólio de projetos nos perfis do GitHub e DIO 🚀
-1. **Efeito de Rede**: Compartilhe seus resultados nas redes sociais com a hashtag **#LabDIONattyOrNot**. Não esqueça de nos marcar: [DIO](https://www.linkedin.com/school/dio-makethechange) e [falvojr](https://www.linkedin.com/in/falvojr).
-
-### Template
-
-```markdown
-# Título do Projeto Extremamente Aesthetic ;)
+# 🎵 Medieval Sound AI
 
 ## 📒 Descrição
-Breve descrição do seu projeto
+
+O Medieval Sound AI é um projeto voltado à criação de trilhas
+sonoras e efeitos sonoros para jogos de RPG medieval, utilizando
+inteligência artificial generativa.
+
+A ideia surgiu a partir do meu interesse por games, música
+e tecnologia, buscando explorar como a inteligência artificial
+pode auxiliar desenvolvedores na criação de ambientes imersivos.
+
+## 🎯 Objetivo
+
+Criar experiências sonoras para três cenários:
+
+- Taverna medieval
+- Floresta encantada
+- Batalha contra chefe
 
 ## 🤖 Tecnologias Utilizadas
-Liste as IAs Generativas e outras ferramentas usadas
+
+- ChatGPT — Engenharia de prompts e planejamento.
+- Suno AI — Geração de trilhas sonoras.
+- ElevenLabs — Geração de efeitos sonoros (planejado).
+- GitHub — Documentação do projeto.
 
 ## 🧐 Processo de Criação
-Descreva como você criou o conteúdo
+
+### 01 - Taverna Medieval
+
+**Música:** The Beginning of a Journey
+
+**Instrumentos:** Alaúde e flauta.
+
+**Atmosfera:** Acolhedora e alegre.
+
+**Ritmo:** Moderado.
+
+**Resultado:** A primeira trilha sonora foi gerada no Suno AI
+e aprovada após avaliação auditiva.
 
 ## 🚀 Resultados
-Apresente os resultados do seu projeto
 
-## 💭 Reflexão (Opcional)
-Comente sobre o desafio de criar algo 'natty' com IA.
-```
+Projeto em desenvolvimento.
 
-### Exemplos e Insigths
+## 💭 Reflexão
 
-- [E-BOOK](/exemplos/E-BOOK.md)
-- [Podcast](/exemplos/PODCAST.md)
-- [Vídeo (Avatar Virtual)](/exemplos/VIDEO.md)
+Seção reservada para os aprendizados ao longo do projeto.
 
-## Links Interessantes
+## 👨‍💻 Autor
 
-[Base10: If You’re Not First, You’re Last: How AI Becomes Mission Critical](https://base10.vc/post/generative-ai-mission-critical/)
+João Henrique Nascimento da Silva
 
-![Base10's Trend Map Generative AI](https://github.com/digitalinnovationone/lab-natty-or-not/assets/730492/f4df26e8-f8f7-4419-8252-c69d73ea930c)
+Projeto desenvolvido para o desafio Natty or Not da DIO.
