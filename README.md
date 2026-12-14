@@ -48,6 +48,26 @@ e aprovada após avaliação auditiva.
 [📄 Consultar prompt e processo de criação](assets/audio/tavern/README.md)
 
 
+### 02 - Floresta Encantada
+
+**Música:** Whispers of the Enchanted Forest
+
+**Instrumentos:** Harpa e flauta.
+
+**Atmosfera:** Mágica e misteriosa.
+
+**Ritmo:** Lento.
+
+**Objetivo:** Transmitir a sensação de exploração,
+mistério e descoberta em uma floresta encantada.
+
+#### 🎧 Ouça a trilha sonora
+
+[▶️ Acessar trilha sonora da floresta](assets/audio/forest/whispers-of-the-enchanted-forest.m4a)
+
+[📄 Consultar prompt e processo de criação](assets/audio/forest/README.md)
+
+
 ## 🚀 Resultados
 
 Projeto em desenvolvimento.
