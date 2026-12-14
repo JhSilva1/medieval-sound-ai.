@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36348647/README.md)
-# ⚔️ Batalha contra chefe
+# ⚔️ Batalha contra Chefe
 
 ![Capa do cenário](../../images/boss.jpeg)
 
@@ -7,12 +6,14 @@
 
 Ferramenta: Suno AI. Os prompts abaixo registram as instruções planejadas; BPM, instrumentos e loop não foram medidos.
 
-## The Fallen King
+---
+
+## 🎵 The Fallen King
 
 - **Finalidade:** Combate.
 - **Arquivo original:** `MAP-the-fallen-king.m4a`.
 - **Duração aproximada:** 3:08.
-- [Acessar áudio](the-fallen-king.m4a)
+- [🎧 Acessar áudio](the-fallen-king.m4a)
 
 ### Prompt
 
@@ -24,12 +25,14 @@ Epic medieval fantasy RPG boss battle soundtrack. Powerful cinematic orchestra, 
 
 Arquivo gerado e validado quanto à decodificação. Avaliação auditiva detalhada a registrar pelo autor.
 
-## The Shadowed Keep
+---
+
+## 🎵 The Shadowed Keep
 
 - **Finalidade:** Preparação para combate.
 - **Arquivo original:** `The Shadowed Keep.wav`.
 - **Duração aproximada:** 2:50.
-- [Acessar áudio](the-shadowed-keep.m4a)
+- [🎧 Acessar áudio](the-shadowed-keep.m4a)
 
 ### Prompt
 
@@ -40,3 +43,7 @@ Dark medieval fantasy RPG pre-boss battle soundtrack. Deep ominous cellos, slow 
 ### Resultado
 
 Arquivo gerado e validado quanto à decodificação. Avaliação auditiva detalhada a registrar pelo autor.
+
+---
+
+[⬅️ Voltar ao projeto principal](../../../README.md)
